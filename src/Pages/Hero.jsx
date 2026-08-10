@@ -22,7 +22,7 @@ function Hero() {
         <div className="hero-btns">
           <button className="btn-primary">View Projects</button>
 
-          <a href="/Surjeet Resume.pdf" download>
+          <a href="./Surjeet Resume.pdf" download>
             <button className="btn-secondary">Download Resume</button>
           </a>
         </div>
